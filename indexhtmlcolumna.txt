@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Célula Interactiva 3D</title>
+  <!-- Script oficial de Google Model Viewer -->
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: #111827;
+      color: #f9fafb;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+    header {
+      padding: 1rem;
+      text-align: center;
+      background-color: #1f2937;
+      border-bottom: 1px solid #374151;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.25rem;
+    }
+    model-viewer {
+      width: 100%;
+      flex: 1;
+      background-color: #111827;
+      --poster-color: transparent;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Modelo 3D: Partes de la Célula</h1>
+  </header>
+
+  <!-- Pega aquí tu etiqueta <model-viewer> exportada del editor -->
+
+
+<model-viewer src="vertebral_column.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1">
+    <button class="Hotspot" slot="hotspot-1" data-position="0.042429108643240454m 5.082686734251619m -0.45559250640662174m" data-normal="0.9742486175655651m -0.1949121206707778m -0.11335297255566612m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Cervical. c1-c7</div>
+    </button><button class="Hotspot" slot="hotspot-2" data-position="0.009310739313839633m 3.6486361278136417m -0.8365042472162765m" data-normal="0.87524179331521m 0.294811438584562m -0.383455367564566m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">TorácicaT1-T12</div>
+    </button><button class="Hotspot" slot="hotspot-3" data-position="0.0061621876774218265m 1.140808893563797m -0.4446091031374948m" data-normal="0.9261770150187251m 0.2097188478477617m -0.3133913555100269m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Lumbar.L1-L5</div>
+    </button><button class="Hotspot" slot="hotspot-4" data-position="-0.3735590933011501m -0.6132329548639746m -0.5272480995069326m" data-normal="0.47350181553785536m -0.23263102859790316m -0.8495168245631374m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Sacro. 5 v.</div>
+    </button><button class="Hotspot" slot="hotspot-5" data-position="0.07962356143463367m -1.0998842745361115m -0.4238054386238481m" data-normal="-0.040045147934871884m 0.9513123826035436m -0.30561599570710185m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Cóccix. hibitualmente 4 segmentos</div>
+    </button>
+    <div class="progress-bar hide" slot="progress-bar">
+        <div class="update-bar"></div>
+    </div>
+    <button slot="ar-button" id="ar-button">
+        View in your space
+    </button>
+    <div id="ar-prompt">
+        <img src="https://modelviewer.dev/shared-assets/icons/hand.png">
+    </div>
+</model-viewer>
+
+</body>
+</html>
